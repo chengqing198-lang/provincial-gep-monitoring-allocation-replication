@@ -1,0 +1,23 @@
+{
+  "title": "Monitoring allocation for provincial ecosystem accounts under uncertain monitoring productivity and hydro-climatic variability",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-18",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "orcid": "0009-0005-4884-3861"
+    }
+  ],
+  "description": "Ecological fiscal transfer rules in China increasingly reference Gross Ecosystem Product (GEP) accounts alongside tight regional station budgets. We build a conditional design-variance model across 32 Chinese provincial-level jurisdictions (31 Mainland provinces plus China Taiwan) separating irreducible environmental variability (lambda) from reducible estimation variance under heterogeneous remote deployment costs (c_k). Direct matching across overlapping years turns runoff–vegetation correlation positive in 22/32 jurisdictions (using MWR-corrected VIC runoff on the Mainland and WRA runoff in China Taiwan), reversing an indirect precipitation–irradiance proxy that was negative in 32/32 provinces. Every jurisdiction exceeds +5% yr^-1 two-sided 1.96-SD single-year screening thresholds under our primary unscaled, unadjusted specification (median 14.13%; median Gaussian power 10.67%) and across the full nine-model sensitivity suite retaining tower-scaled and polygon-shape variants. At lambda = 0% and equal unit costs, exact integer dynamic programming lowers modeled national portfolio variance at B = 128 by 60.24% against a hypothetical GDP-proportional rule (40.49% vs area; 36.90% vs uniform; 15.31% vs value-share), yet only 5.35% against value-by-volatility proportional siting (0.46% at B = 1,024). Setting lambda = 50% drops GDP-relative savings to 11.95% (0% at lambda = 100%). Fivefold remote costs retain 48.23% equal-spending savings. Across five rival uncertainty models, single-model integer DP optima incur 18.23%–36.35% worst-case regret. Among ten prespecified benchmark rules, value-by-volatility proportional siting achieves the lowest worst-case regret (14.94%, though strictly dominated by a one-station swap at 12.85%), whereas an exact integer minimax-regret MIP cuts worst-case regret to 5.90% (MIP gap = 0). Biophysical density tracks compiled monetary GEP across 21 sites (rho = 0.842; both-area partial 0.494; raw-density numerator permutation p = 0.01535). Under an assumed inverse-count law, modeled siting gains across China's 32 jurisdictions depend directly on unresolved monitoring productivity, deployment costs, and structural model uncertainty.",
+  "keywords": [
+    "Gross Ecosystem Product",
+    "SEEA-EA",
+    "Monitoring network design",
+    "Minimax regret optimization",
+    "Hydro-climatic variability",
+    "Value of information"
+  ]
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, replication data, or minimax monitoring allocation solver, please cite the accompanying manuscript."
+type: software
+title: "Monitoring allocation for provincial ecosystem accounts under uncertain monitoring productivity and hydro-climatic variability"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+keywords:
+  - Gross Ecosystem Product
+  - SEEA-EA
+  - Monitoring network design
+  - Minimax regret optimization
+  - Hydro-climatic variability
+  - Value of information

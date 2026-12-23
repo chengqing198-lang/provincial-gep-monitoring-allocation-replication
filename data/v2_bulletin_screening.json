@@ -1,0 +1,256 @@
+{
+  "reclassification": [
+    {
+      "model": "primary",
+      "metric": "arithmetic",
+      "rule": "Original",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 3,
+      "other_n": 7,
+      "fisher_p": 0.20454545454545459
+    },
+    {
+      "model": "primary",
+      "metric": "arithmetic",
+      "rule": "Exclude Qinghai",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 2,
+      "other_n": 6,
+      "fisher_p": 0.4545454545454546
+    },
+    {
+      "model": "primary",
+      "metric": "arithmetic",
+      "rule": "Same year only",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 1,
+      "other_n": 3,
+      "fisher_p": 0.375
+    },
+    {
+      "model": "primary",
+      "metric": "arithmetic",
+      "rule": "Lishui annual",
+      "annual_above": 1,
+      "annual_n": 6,
+      "other_above": 2,
+      "other_n": 6,
+      "fisher_p": 1.0
+    },
+    {
+      "model": "primary",
+      "metric": "log",
+      "rule": "Original",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 4,
+      "other_n": 7,
+      "fisher_p": 0.0808080808080808
+    },
+    {
+      "model": "primary",
+      "metric": "log",
+      "rule": "Exclude Qinghai",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 3,
+      "other_n": 6,
+      "fisher_p": 0.1818181818181818
+    },
+    {
+      "model": "primary",
+      "metric": "log",
+      "rule": "Same year only",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 2,
+      "other_n": 3,
+      "fisher_p": 0.10714285714285714
+    },
+    {
+      "model": "primary",
+      "metric": "log",
+      "rule": "Lishui annual",
+      "annual_above": 1,
+      "annual_n": 6,
+      "other_above": 3,
+      "other_n": 6,
+      "fisher_p": 0.5454545454545454
+    },
+    {
+      "model": "power",
+      "metric": "arithmetic",
+      "rule": "Original",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 3,
+      "other_n": 7,
+      "fisher_p": 0.20454545454545459
+    },
+    {
+      "model": "power",
+      "metric": "arithmetic",
+      "rule": "Exclude Qinghai",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 2,
+      "other_n": 6,
+      "fisher_p": 0.4545454545454546
+    },
+    {
+      "model": "power",
+      "metric": "arithmetic",
+      "rule": "Same year only",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 1,
+      "other_n": 3,
+      "fisher_p": 0.375
+    },
+    {
+      "model": "power",
+      "metric": "arithmetic",
+      "rule": "Lishui annual",
+      "annual_above": 1,
+      "annual_n": 6,
+      "other_above": 2,
+      "other_n": 6,
+      "fisher_p": 1.0
+    },
+    {
+      "model": "power",
+      "metric": "log",
+      "rule": "Original",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 3,
+      "other_n": 7,
+      "fisher_p": 0.20454545454545459
+    },
+    {
+      "model": "power",
+      "metric": "log",
+      "rule": "Exclude Qinghai",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 2,
+      "other_n": 6,
+      "fisher_p": 0.4545454545454546
+    },
+    {
+      "model": "power",
+      "metric": "log",
+      "rule": "Same year only",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 1,
+      "other_n": 3,
+      "fisher_p": 0.375
+    },
+    {
+      "model": "power",
+      "metric": "log",
+      "rule": "Lishui annual",
+      "annual_above": 1,
+      "annual_n": 6,
+      "other_above": 2,
+      "other_n": 6,
+      "fisher_p": 1.0
+    },
+    {
+      "model": "legacy",
+      "metric": "arithmetic",
+      "rule": "Original",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 4,
+      "other_n": 7,
+      "fisher_p": 0.0808080808080808
+    },
+    {
+      "model": "legacy",
+      "metric": "arithmetic",
+      "rule": "Exclude Qinghai",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 3,
+      "other_n": 6,
+      "fisher_p": 0.1818181818181818
+    },
+    {
+      "model": "legacy",
+      "metric": "arithmetic",
+      "rule": "Same year only",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 2,
+      "other_n": 3,
+      "fisher_p": 0.10714285714285714
+    },
+    {
+      "model": "legacy",
+      "metric": "arithmetic",
+      "rule": "Lishui annual",
+      "annual_above": 1,
+      "annual_n": 6,
+      "other_above": 3,
+      "other_n": 6,
+      "fisher_p": 0.5454545454545454
+    },
+    {
+      "model": "legacy",
+      "metric": "log",
+      "rule": "Original",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 5,
+      "other_n": 7,
+      "fisher_p": 0.027777777777777773
+    },
+    {
+      "model": "legacy",
+      "metric": "log",
+      "rule": "Exclude Qinghai",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 4,
+      "other_n": 6,
+      "fisher_p": 0.0606060606060606
+    },
+    {
+      "model": "legacy",
+      "metric": "log",
+      "rule": "Same year only",
+      "annual_above": 0,
+      "annual_n": 5,
+      "other_above": 2,
+      "other_n": 3,
+      "fisher_p": 0.10714285714285714
+    },
+    {
+      "model": "legacy",
+      "metric": "log",
+      "rule": "Lishui annual",
+      "annual_above": 1,
+      "annual_n": 6,
+      "other_above": 4,
+      "other_n": 6,
+      "fisher_p": 0.24242424242424238
+    }
+  ],
+  "annual_parent_site_ratio": {
+    "min": 6.181055993528257,
+    "median": 11.342372668634622,
+    "max": 90.85539049707592
+  },
+  "Lishui_nominal_pct": 7.523823586688327,
+  "Lishui_reported_pct": 5.12,
+  "Shenzhen_total_pct": 1.0,
+  "Shenzhen_regulating_pct": -1.8,
+  "Shenzhen_source": "https://meeb.sz.gov.cn/xxgk/qt/tzgg/content/post_10359115.html",
+  "Lishui_source": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1756/site/attach/-1/1912191801239495683.pdf#page=4",
+  "interpretation": "Parent screens only. Dependence makes Fisher tests illustrative. Park rows share one interval and are outside both groups."
+}

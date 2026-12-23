@@ -1,0 +1,1921 @@
+{
+  "version": "2.1",
+  "seed": 20261217,
+  "versions": {
+    "python": "3.11.11",
+    "numpy": "2.4.5",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "pyarrow": "25.0.0",
+    "shapely": "2.1.2"
+  },
+  "population_sources": [
+    "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817198.html",
+    "https://www.stats.gov.cn/sj/tjgb/rkpcgb/qgrkpcgb/202302/t20230206_1902002.html"
+  ],
+  "population_basis": "Mainland residents excluding separately listed military. China Taiwan uses end-2020 registered population.",
+  "ec": {
+    "eligible": 32,
+    "provinces": 13,
+    "kappa": 8.24354364490104,
+    "loo_rho": -0.23684693340222915,
+    "MedAE_pp": 11.762776705593415,
+    "MAE_pp": 12.887190614131793,
+    "constant_MAE_pp": 7.984117692072132,
+    "worse_pct": 61.41032874462997,
+    "province_bootstrap_draws": 20000,
+    "CI95": [
+      4.792763039660582,
+      14.860904855264511
+    ],
+    "province_medians": {
+      "Gansu": 50.21354422402858,
+      "Guangdong": 2.6434727125419766,
+      "Hebei": 24.081835473948104,
+      "Heilongjiang": 11.144648766126652,
+      "Hunan": 1.8324796244338535,
+      "Inner Mongolia": 11.950459729211964,
+      "Jiangxi": 4.792763039660582,
+      "Jilin": 7.389963740114197,
+      "Liaoning": 8.24354364490104,
+      "Qinghai": 20.940089841414437,
+      "Shandong": 3.0999875290566963,
+      "Xizang": 14.860904855264511,
+      "Yunnan": 7.907977156199439
+    }
+  },
+  "urban_variogram": [
+    {
+      "cap_km": 5000,
+      "range_km": 4999.999999999999,
+      "nugget": 0.8197492181638847,
+      "partial_sill": 0.274781572495518,
+      "hit": true,
+      "cost": 0.6555744417916426,
+      "weighted_SSE": 0.9950067765348863,
+      "half_weighted_SSE": 0.49750338826744317
+    },
+    {
+      "cap_km": 10000,
+      "range_km": 9999.999999999962,
+      "nugget": 0.8180686112652557,
+      "partial_sill": 0.5434256401650106,
+      "hit": true,
+      "cost": 0.6551309043002885,
+      "weighted_SSE": 0.9943335916432691,
+      "half_weighted_SSE": 0.49716679582163453
+    },
+    {
+      "cap_km": 100000,
+      "range_km": 99999.99999999999,
+      "nugget": 0.8167443032312619,
+      "partial_sill": 5.3454238391758855,
+      "hit": true,
+      "cost": 0.6547206889302526,
+      "weighted_SSE": 0.993710981841842,
+      "half_weighted_SSE": 0.496855490920921
+    }
+  ],
+  "covariance": {
+    "proxy_positive": 0,
+    "matched_positive": 22,
+    "rank_agreement": 0.08357771260997067,
+    "median_fu": 0.5139442065528734,
+    "median_fu_full": 0.4323682995246475,
+    "max_water_sd_discrepancy": 0.0,
+    "attenuation": {
+      "attenuation_p": {
+        "min": 1.0103979296137497,
+        "median": 1.1507047854799837,
+        "max": 2.7805195547066806
+      },
+      "attenuation_sw": {
+        "min": 1.0074819065090714,
+        "median": 1.0501495665353713,
+        "max": 1.6090382680584128
+      },
+      "attenuation_wet": {
+        "min": 1.0117560573190925,
+        "median": 1.1404110337374531,
+        "max": 1.995031727576103
+      }
+    }
+  },
+  "synchrony": {
+    "primary": {
+      "median_pair_r": 0.19676377484469404,
+      "national_sd": 5.189180251924053,
+      "diagonal_sd": 2.110475200402483,
+      "sd_ratio": 2.4587733847497653,
+      "variance_ratio": 6.045566557553817
+    },
+    "legacy": {
+      "median_pair_r": 0.1879496759026896,
+      "national_sd": 5.919302027364354,
+      "diagonal_sd": 2.811618710577942,
+      "sd_ratio": 2.1053004111455826,
+      "variance_ratio": 4.43228982116976
+    }
+  },
+  "specifications": {
+    "V2_Primary_MatchedFullCov_NoEC": {
+      "mde95": {
+        "min": 5.128679055434445,
+        "median": 14.128324331973204,
+        "max": 32.34057249347673
+      },
+      "level": {
+        "min": 1.8502672135852616,
+        "median": 5.0970581336434435,
+        "max": 11.667468427343124
+      },
+      "above_five": 32
+    },
+    "V2_MatchedWF_Only_NoEC": {
+      "mde95": {
+        "min": 5.276615456359812,
+        "median": 15.217702651776586,
+        "max": 34.00626467873936
+      },
+      "level": {
+        "min": 1.9036380463804958,
+        "median": 5.4900718056896585,
+        "max": 12.268398141408763
+      },
+      "above_five": 32
+    },
+    "V2_ZeroCov_NoEC": {
+      "mde95": {
+        "min": 5.2558227381272005,
+        "median": 15.179450786942667,
+        "max": 33.84075950858794
+      },
+      "level": {
+        "min": 1.8961366830837711,
+        "median": 5.476271727619712,
+        "max": 12.208689045421258
+      },
+      "above_five": 32
+    },
+    "V2_Consistent_45_45_10_MatchedFullCov": {
+      "mde95": {
+        "min": 7.623524937812499,
+        "median": 23.889441858496124,
+        "max": 41.32019237738619
+      },
+      "level": {
+        "min": 2.7503296837101896,
+        "median": 8.618564457604268,
+        "max": 14.907034811215542
+      },
+      "above_five": 32
+    },
+    "V2_Power24yr_NoShape": {
+      "mde95": {
+        "min": 9.309744084133914,
+        "median": 15.668057607862647,
+        "max": 25.329167357230205
+      },
+      "level": {
+        "min": 3.358664884184916,
+        "median": 5.6525458074189565,
+        "max": 9.137972449033887
+      },
+      "above_five": 32
+    },
+    "V2_Legacy_EC8244_MatchedFullCov": {
+      "mde95": {
+        "min": 6.689198632139015,
+        "median": 20.695848563069546,
+        "max": 48.854276657895404
+      },
+      "level": {
+        "min": 2.413253935453712,
+        "median": 7.46641574558997,
+        "max": 17.625097099368112
+      },
+      "above_five": 32
+    },
+    "V2_Legacy_EC8244_ProxyCov_Shaped": {
+      "mde95": {
+        "min": 5.256584683693661,
+        "median": 15.005980580325947,
+        "max": 34.00974262044308
+      },
+      "level": {
+        "min": 1.8964115692454746,
+        "median": 5.413689095256183,
+        "max": 12.269652874145123
+      },
+      "above_five": 32
+    },
+    "V2_ShapeAdjusted_MatchedFullCov": {
+      "mde95": {
+        "min": 5.083773590516094,
+        "median": 13.793615417697218,
+        "max": 31.955273912430116
+      },
+      "level": {
+        "min": 1.834066724423986,
+        "median": 4.976305611700518,
+        "max": 11.528464733751486
+      },
+      "above_five": 32
+    },
+    "V2_AR1_Stationary_LevelAdj": {
+      "mde95": {
+        "min": 5.128679055434445,
+        "median": 14.128324331973204,
+        "max": 32.34057249347673
+      },
+      "level": {
+        "min": 1.9761615490473698,
+        "median": 5.650367488357254,
+        "max": 11.316107020198093
+      },
+      "above_five": 32
+    }
+  },
+  "ar1": {
+    "formula": "Diagonal A. Cij = Dij/(2-ai-aj), innovation covariance C-ACA. D is the annual difference covariance. Direct results with negative innovation eigenvalues are algebraic diagnostics only. Feasible fits contract the spread of the three persistence coefficients toward their mean by bisection, retaining D. AR(1) allocation uses the feasible fit.",
+    "invalid_direct": {
+      "primary_detrended_direct": [
+        "Chongqing",
+        "Qinghai"
+      ],
+      "primary_stationary_direct": [
+        "Tianjin",
+        "Jilin",
+        "Heilongjiang",
+        "Chongqing",
+        "Guizhou",
+        "Gansu",
+        "Qinghai"
+      ]
+    },
+    "lag_summary": {
+      "runoff": {
+        "min": -0.21026179653346805,
+        "median": 0.03529303896854002,
+        "max": 0.40659600093100373
+      },
+      "log_runoff": {
+        "min": -0.21802263762595991,
+        "median": 0.018705867147961054,
+        "max": 0.34491175949776515
+      },
+      "precipitation": {
+        "min": -0.17370073163657992,
+        "median": 0.27629587830574903,
+        "max": 0.6211487850196117
+      },
+      "shortwave": {
+        "min": -0.3699772633644385,
+        "median": 0.11714116651041151,
+        "max": 0.7519378228086231
+      },
+      "wetness": {
+        "min": 0.10025711871052519,
+        "median": 0.46360273478019676,
+        "max": 0.7797770376838354
+      },
+      "temperature": {
+        "min": 0.15964592939644456,
+        "median": 0.44881725856171084,
+        "max": 0.8303803876040194
+      },
+      "log_vegetation": {
+        "min": 0.07734778467809698,
+        "median": 0.5542733908425441,
+        "max": 0.834648312135094
+      },
+      "log_composite": {
+        "min": -0.07834057361804471,
+        "median": 0.4130442212898061,
+        "max": 0.7191898130917925
+      }
+    },
+    "cadence": {
+      "2": {
+        "power_pct": {
+          "min": 5.16803834682972,
+          "median": 5.886375387414585,
+          "max": 11.913416806051998
+        },
+        "endpoint": {
+          "min": 3.0,
+          "median": 7.5,
+          "max": 17.0
+        },
+        "ols_independent": {
+          "min": 4.0,
+          "median": 7.0,
+          "max": 12.0
+        },
+        "ols_conservative": {
+          "min": 5.0,
+          "median": 9.0,
+          "max": 15.0
+        },
+        "primary_stationary_direct_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 16.0
+        },
+        "primary_stationary_direct_ols": {
+          "min": 4.0,
+          "median": 8.0,
+          "max": 11.0
+        },
+        "primary_stationary_feasible_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 16.0
+        },
+        "primary_stationary_feasible_ols": {
+          "min": 4.0,
+          "median": 8.0,
+          "max": 12.0
+        },
+        "legacy_stationary_direct_endpoint": {
+          "min": 3.0,
+          "median": 9.5,
+          "max": 34.0
+        },
+        "legacy_stationary_direct_ols": {
+          "min": 4.0,
+          "median": 9.0,
+          "max": 32.0
+        },
+        "legacy_stationary_feasible_endpoint": {
+          "min": 3.0,
+          "median": 9.5,
+          "max": 34.0
+        },
+        "legacy_stationary_feasible_ols": {
+          "min": 4.0,
+          "median": 9.0,
+          "max": 32.0
+        },
+        "primary_detrended_direct_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 16.0
+        },
+        "primary_detrended_direct_ols": {
+          "min": 4.0,
+          "median": 7.5,
+          "max": 11.0
+        },
+        "primary_detrended_feasible_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 16.0
+        },
+        "primary_detrended_feasible_ols": {
+          "min": 4.0,
+          "median": 7.5,
+          "max": 11.0
+        },
+        "legacy_detrended_direct_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 22.0
+        },
+        "legacy_detrended_direct_ols": {
+          "min": 4.0,
+          "median": 8.0,
+          "max": 18.0
+        },
+        "legacy_detrended_feasible_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 22.0
+        },
+        "legacy_detrended_feasible_ols": {
+          "min": 4.0,
+          "median": 8.0,
+          "max": 18.0
+        }
+      },
+      "3": {
+        "power_pct": {
+          "min": 5.379092225659458,
+          "median": 7.007148006879865,
+          "max": 20.89106175631943
+        },
+        "endpoint": {
+          "min": 2.0,
+          "median": 5.0,
+          "max": 11.0
+        },
+        "ols_independent": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "ols_conservative": {
+          "min": 4.0,
+          "median": 7.0,
+          "max": 12.0
+        },
+        "primary_stationary_direct_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 11.0
+        },
+        "primary_stationary_direct_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "primary_stationary_feasible_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 11.0
+        },
+        "primary_stationary_feasible_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "legacy_stationary_direct_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 23.0
+        },
+        "legacy_stationary_direct_ols": {
+          "min": 3.0,
+          "median": 7.0,
+          "max": 24.0
+        },
+        "legacy_stationary_feasible_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 23.0
+        },
+        "legacy_stationary_feasible_ols": {
+          "min": 3.0,
+          "median": 7.0,
+          "max": 24.0
+        },
+        "primary_detrended_direct_endpoint": {
+          "min": 2.0,
+          "median": 5.0,
+          "max": 11.0
+        },
+        "primary_detrended_direct_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "primary_detrended_feasible_endpoint": {
+          "min": 2.0,
+          "median": 5.0,
+          "max": 11.0
+        },
+        "primary_detrended_feasible_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "legacy_detrended_direct_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 15.0
+        },
+        "legacy_detrended_direct_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 14.0
+        },
+        "legacy_detrended_feasible_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 15.0
+        },
+        "legacy_detrended_feasible_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 14.0
+        }
+      },
+      "5": {
+        "power_pct": {
+          "min": 6.057933461181537,
+          "median": 10.66985332634659,
+          "max": 48.04435176392621
+        },
+        "endpoint": {
+          "min": 2.0,
+          "median": 3.0,
+          "max": 7.0
+        },
+        "ols_independent": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "ols_conservative": {
+          "min": 3.0,
+          "median": 5.0,
+          "max": 8.0
+        },
+        "primary_stationary_direct_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "primary_stationary_direct_ols": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "primary_stationary_feasible_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "primary_stationary_feasible_ols": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "legacy_stationary_direct_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 14.0
+        },
+        "legacy_stationary_direct_ols": {
+          "min": 3.0,
+          "median": 5.0,
+          "max": 16.0
+        },
+        "legacy_stationary_feasible_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 14.0
+        },
+        "legacy_stationary_feasible_ols": {
+          "min": 3.0,
+          "median": 5.0,
+          "max": 16.0
+        },
+        "primary_detrended_direct_endpoint": {
+          "min": 2.0,
+          "median": 3.0,
+          "max": 7.0
+        },
+        "primary_detrended_direct_ols": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 6.0
+        },
+        "primary_detrended_feasible_endpoint": {
+          "min": 2.0,
+          "median": 3.0,
+          "max": 7.0
+        },
+        "primary_detrended_feasible_ols": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 6.0
+        },
+        "legacy_detrended_direct_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 9.0
+        },
+        "legacy_detrended_direct_ols": {
+          "min": 3.0,
+          "median": 4.5,
+          "max": 10.0
+        },
+        "legacy_detrended_feasible_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 9.0
+        },
+        "legacy_detrended_feasible_ols": {
+          "min": 3.0,
+          "median": 4.5,
+          "max": 10.0
+        }
+      }
+    }
+  },
+  "allocation": {
+    "problems": 259,
+    "distinct_dp_instances": 192,
+    "max_dp_gap": 1.6653345369377348e-16,
+    "max_kkt": 2.6020852139652106e-18,
+    "budgets": [
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "primary_savings": {
+      "Area": [
+        36.482953650407254,
+        35.8614295615468,
+        40.49169979386229,
+        46.155138734885796,
+        49.30101653985249,
+        52.00835160779731
+      ],
+      "CERN": [
+        43.19598803001874,
+        54.58479541510588,
+        62.53867940146892,
+        72.60778565740034,
+        81.84949994583604,
+        89.27306355015307
+      ],
+      "Equal variance": [
+        8.546049441371473,
+        10.313872088153786,
+        14.367250671768838,
+        14.567932785343562,
+        14.173746898330918,
+        14.46294615513375
+      ],
+      "GDP": [
+        39.97932369504338,
+        49.814269139924775,
+        60.24154491984842,
+        71.70227172570993,
+        75.33301968909156,
+        80.97682026440762
+      ],
+      "Population": [
+        41.61771064358392,
+        49.27169072033127,
+        59.22213349202225,
+        62.19611733200134,
+        74.30890033288738,
+        76.61679461828066
+      ],
+      "Uniform": [
+        32.034179653067355,
+        35.10555028815353,
+        36.90312381895345,
+        37.996925784826004,
+        38.81646600235723,
+        39.324291983088834
+      ],
+      "VIIRS": [
+        40.16649871678509,
+        50.54072945240199,
+        51.92790228644779,
+        63.85353696003156,
+        70.08561847627396,
+        74.50512444623544
+      ],
+      "Value": [
+        17.715715589877867,
+        17.510949251256037,
+        15.310109308604925,
+        14.895775087114227,
+        14.735138617698397,
+        14.505638707328771
+      ],
+      "Volatility": [
+        30.129608471930204,
+        29.75367194685766,
+        27.909320228460956,
+        30.61566472699181,
+        31.178759378031597,
+        31.62086156958548
+      ],
+      "Weighted": [
+        11.632658894564408,
+        9.226935682281301,
+        5.347181451341932,
+        2.322313020282085,
+        1.034882895369249,
+        0.4569257437966878
+      ]
+    },
+    "B128_contributions_pct": {
+      "45/45/10": {
+        "Beijing": -0.003367489928952454,
+        "Tianjin": -0.017546248934225447,
+        "Hebei": -0.15210786113292243,
+        "Shanxi": -0.08365415425057562,
+        "Inner Mongolia": -0.5059502120579707,
+        "Liaoning": -0.4459733765263683,
+        "Jilin": 0.5197836552102439,
+        "Heilongjiang": 1.6692122242686995,
+        "Shanghai": -0.024234424744603366,
+        "Jiangsu": -1.0960944561989217,
+        "Zhejiang": -0.32304279482659964,
+        "Anhui": 0.8855891705804617,
+        "Fujian": 3.2389873651257175,
+        "Jiangxi": 5.005722943337658,
+        "Shandong": -0.9105051376536472,
+        "Henan": -0.5690285956530797,
+        "Hubei": 0.4039725468003367,
+        "Hunan": 0.9552994386739795,
+        "Guangdong": -0.9620530433486585,
+        "Guangxi": 6.245396091877521,
+        "Hainan": 0.747197939761096,
+        "Chongqing": 0.0,
+        "Sichuan": 0.8257795345052791,
+        "Guizhou": 1.1678603204278648,
+        "Yunnan": 1.0528563123155308,
+        "Xizang": 82.00109478178864,
+        "Shaanxi": -0.5368487507528646,
+        "Gansu": -0.10902476412180388,
+        "Qinghai": 1.2955072279044773,
+        "Ningxia": -0.0003501226476128988,
+        "Xinjiang": -0.2744781197987063,
+        "China Taiwan": 0.0
+      },
+      "AR(1)": {
+        "Beijing": -0.011914904321868315,
+        "Tianjin": -0.06634132779409423,
+        "Hebei": -0.6194445106894604,
+        "Shanxi": -0.19236915400324048,
+        "Inner Mongolia": 0.0,
+        "Liaoning": -0.3693616432868839,
+        "Jilin": 0.48252505011675695,
+        "Heilongjiang": 3.183552622342699,
+        "Shanghai": -0.041098910523868284,
+        "Jiangsu": -0.7433490488529345,
+        "Zhejiang": -0.47146263503800706,
+        "Anhui": 0.0,
+        "Fujian": 1.5268380024779147,
+        "Jiangxi": 3.4595875844421746,
+        "Shandong": -0.8816871805986063,
+        "Henan": -0.5192638620355166,
+        "Hubei": 0.0,
+        "Hunan": 0.37747878205293967,
+        "Guangdong": -1.1661364595906374,
+        "Guangxi": 5.298675582052641,
+        "Hainan": 0.9901522328840656,
+        "Chongqing": 0.0,
+        "Sichuan": 0.7596065796563117,
+        "Guizhou": 1.0502583587573016,
+        "Yunnan": 1.495581923118288,
+        "Xizang": 85.87932853384378,
+        "Shaanxi": -0.37088489669864755,
+        "Gansu": -0.08633139315044548,
+        "Qinghai": 1.0388462570710133,
+        "Ningxia": -0.0027855822316835187,
+        "Xinjiang": 0.0,
+        "China Taiwan": 0.0
+      },
+      "CERN+EC": {
+        "Beijing": -0.019761296417675312,
+        "Tianjin": -0.08450820761753453,
+        "Hebei": -0.36499355656082005,
+        "Shanxi": -0.2872677747316999,
+        "Inner Mongolia": -0.06516845668154847,
+        "Liaoning": -0.7162747689104773,
+        "Jilin": 0.0,
+        "Heilongjiang": 1.8632325541559696,
+        "Shanghai": -0.04929531276094117,
+        "Jiangsu": -1.318705781593722,
+        "Zhejiang": -0.7410128760829712,
+        "Anhui": 1.0906593244370788,
+        "Fujian": 3.997946883202285,
+        "Jiangxi": 5.569493105690805,
+        "Shandong": -0.9017967018238447,
+        "Henan": -0.7917318103295938,
+        "Hubei": 1.0624342641239375,
+        "Hunan": 1.0931112167583117,
+        "Guangdong": -1.3187236868547632,
+        "Guangxi": 8.817021979897225,
+        "Hainan": 1.4322467944023225,
+        "Chongqing": 0.49206518285204137,
+        "Sichuan": 1.5615885179907913,
+        "Guizhou": 2.059103379946302,
+        "Yunnan": -0.3891730320261535,
+        "Xizang": 78.46764830294023,
+        "Shaanxi": -0.5541247190388697,
+        "Gansu": -0.015516321326457957,
+        "Qinghai": 0.0,
+        "Ningxia": -0.004085186046196693,
+        "Xinjiang": -0.3642797368736281,
+        "China Taiwan": 0.47986771927958677
+      },
+      "Legacy": {
+        "Beijing": -0.012983966803770711,
+        "Tianjin": -0.05653595334521003,
+        "Hebei": -0.687751539620806,
+        "Shanxi": -0.4529921179437153,
+        "Inner Mongolia": 1.6620304835855135,
+        "Liaoning": -0.6693495215897056,
+        "Jilin": 3.934394858409312,
+        "Heilongjiang": 21.638508787370416,
+        "Shanghai": -0.052761721281052755,
+        "Jiangsu": -1.123655777776978,
+        "Zhejiang": -0.298650008726695,
+        "Anhui": 0.409307576995342,
+        "Fujian": 0.4411509222730654,
+        "Jiangxi": 2.537316497576098,
+        "Shandong": -1.052109823422481,
+        "Henan": -0.7509125195380547,
+        "Hubei": 0.3973680418139542,
+        "Hunan": 0.43979877998642625,
+        "Guangdong": -1.5478909624426178,
+        "Guangxi": 2.0430561210659373,
+        "Hainan": 0.3973052296660352,
+        "Chongqing": 0.0,
+        "Sichuan": 0.39938694767434574,
+        "Guizhou": 0.9609683409270765,
+        "Yunnan": 0.45996018958736495,
+        "Xizang": 71.05227977980314,
+        "Shaanxi": -0.6623576001694227,
+        "Gansu": -0.07844213707802788,
+        "Qinghai": 1.3042307531548016,
+        "Ningxia": -0.002528255632042963,
+        "Xinjiang": -0.2960102300366701,
+        "China Taiwan": -0.3321311744815679
+      },
+      "Max-Overlap": {
+        "Beijing": -0.013614443098837966,
+        "Tianjin": -0.05822149314883137,
+        "Hebei": -0.3831777913629779,
+        "Shanxi": -0.1979116496484705,
+        "Inner Mongolia": -0.06631011194924157,
+        "Liaoning": -0.38381295745690786,
+        "Jilin": 0.0,
+        "Heilongjiang": 1.7329470000657066,
+        "Shanghai": -0.03396175111380699,
+        "Jiangsu": -0.9085155370453367,
+        "Zhejiang": -0.5105169936074808,
+        "Anhui": 0.42937377614801675,
+        "Fujian": 2.754364855579508,
+        "Jiangxi": 4.698457357280012,
+        "Shandong": -0.9036918980288996,
+        "Henan": -0.5454595413907694,
+        "Hubei": 0.7319585987401889,
+        "Hunan": 1.2551555446826521,
+        "Guangdong": -1.0457534369006314,
+        "Guangxi": 5.7580645780565405,
+        "Hainan": 0.9867390313746106,
+        "Chongqing": 0.3390057661837603,
+        "Sichuan": 0.777001581621912,
+        "Guizhou": 1.103362274185427,
+        "Yunnan": 0.33514843789444143,
+        "Xizang": 84.46856407631772,
+        "Shaanxi": -0.3817613630989572,
+        "Gansu": -0.014253185913679958,
+        "Qinghai": 0.0,
+        "Ningxia": -0.002814467826329711,
+        "Xinjiang": -0.250968643195379,
+        "China Taiwan": 0.33060238665604874
+      },
+      "POWER": {
+        "Beijing": -0.11014636460537129,
+        "Tianjin": -0.7487109418375391,
+        "Hebei": -0.6485394885905852,
+        "Shanxi": -1.3621148779146552,
+        "Inner Mongolia": 3.8263020461566883,
+        "Liaoning": -1.4907578105649486,
+        "Jilin": 4.839194495454725,
+        "Heilongjiang": 6.350221330464367,
+        "Shanghai": -0.31660191322162917,
+        "Jiangsu": -3.4842361878736163,
+        "Zhejiang": -1.5374830849169576,
+        "Anhui": 0.0,
+        "Fujian": 2.4031443090422053,
+        "Jiangxi": 2.2775873492288867,
+        "Shandong": 0.0,
+        "Henan": -0.8058000210331937,
+        "Hubei": 0.0,
+        "Hunan": -0.766638083106625,
+        "Guangdong": -1.5905278375458651,
+        "Guangxi": 6.323140933218334,
+        "Hainan": 0.0,
+        "Chongqing": -1.2062625366666644,
+        "Sichuan": 0.0,
+        "Guizhou": 0.0,
+        "Yunnan": 2.5252961677771695,
+        "Xizang": 83.46283578448629,
+        "Shaanxi": -1.1155470064787385,
+        "Gansu": -0.29907222516520815,
+        "Qinghai": 0.0,
+        "Ningxia": -0.03673126889624491,
+        "Xinjiang": 1.0629369604921026,
+        "China Taiwan": 2.44851027209706
+      },
+      "Primary": {
+        "Beijing": -0.013572492650098644,
+        "Tianjin": -0.05804209412779646,
+        "Hebei": -0.3342474608986448,
+        "Shanxi": -0.19730182062695129,
+        "Inner Mongolia": -0.5371095381398905,
+        "Liaoning": -0.382630307114151,
+        "Jilin": 0.5004921018076577,
+        "Heilongjiang": 1.7276072367153845,
+        "Shanghai": -0.03385710410850135,
+        "Jiangsu": -0.9057161104225209,
+        "Zhejiang": -0.50894392764985,
+        "Anhui": 0.4280507383670704,
+        "Fujian": 2.4163724441938896,
+        "Jiangxi": 4.68397990909579,
+        "Shandong": -0.9009073345789529,
+        "Henan": -0.5437788062799486,
+        "Hubei": 0.40539066691712533,
+        "Hunan": 1.2512880094515135,
+        "Guangdong": -1.0425311364635013,
+        "Guangxi": 5.74032214150105,
+        "Hainan": 0.6557990487832465,
+        "Chongqing": 0.33796118111234885,
+        "Sichuan": 0.7746073915119261,
+        "Guizhou": 1.0999624625157105,
+        "Yunnan": 1.002347215451493,
+        "Xizang": 83.8754503556099,
+        "Shaanxi": -0.380585034373862,
+        "Gansu": -0.09946487105983476,
+        "Qinghai": 1.2920582596382248,
+        "Ningxia": -0.0028057955517886393,
+        "Xinjiang": -0.2501953286260563,
+        "China Taiwan": 0.0
+      }
+    },
+    "B128_GDP_by_case": {
+      "Primary": 60.24154491984842,
+      "45/45/10": 58.573733347013004,
+      "CERN+EC": 53.962363343027356,
+      "Max-Overlap": 61.63272528055571,
+      "POWER": 36.217311227057266,
+      "Legacy": 57.59512902542628,
+      "AR(1)": 61.959734471820774
+    },
+    "worst_regret_pct": {
+      "Integer minimax MIP": 5.904607533637507,
+      "Primary": 28.01347209014713,
+      "45/45/10": 36.35360229977884,
+      "POWER": 18.226135387487318,
+      "Legacy": 24.816603141988903,
+      "AR(1)": 21.55631441602932,
+      "Value": 19.570129129540348,
+      "Weighted": 14.940120921496348,
+      "Area": 75.90278096299225,
+      "Uniform": 58.984921132856385,
+      "GDP": 162.87934274781185
+    },
+    "full_16_worst_regret_pct": {
+      "Integer minimax MIP": 5.904607533637507,
+      "Primary": 28.01347209014713,
+      "45/45/10": 36.35360229977884,
+      "POWER": 18.226135387487318,
+      "Legacy": 24.816603141988903,
+      "AR(1)": 21.55631441602932,
+      "Weighted": 14.940120921496348,
+      "Equal variance": 17.906341284632752,
+      "Value": 19.570129129540348,
+      "Volatility": 41.39645790602564,
+      "Uniform": 58.984921132856385,
+      "Area": 75.90278096299225,
+      "VIIRS": 113.2340825524917,
+      "GDP": 162.87934274781185,
+      "Population": 155.29273950184432,
+      "CERN": 179.2194791742749
+    },
+    "minimum_worst_among_prespecified": "Weighted",
+    "minimax_mip": {
+      "budget": 128,
+      "mip_gap": 0.0,
+      "worst_regret_pct": 5.904607533637507,
+      "regrets_pct": {
+        "Primary": 5.012582202757998,
+        "45/45/10": 5.904607533637507,
+        "POWER": 5.813433612827978,
+        "Legacy": 5.901041034164711,
+        "AR(1)": 3.8347283300840918
+      },
+      "allocation": {
+        "Beijing": 0,
+        "Tianjin": 0,
+        "Hebei": 1,
+        "Shanxi": 1,
+        "Inner Mongolia": 3,
+        "Liaoning": 1,
+        "Jilin": 4,
+        "Heilongjiang": 8,
+        "Shanghai": 0,
+        "Jiangsu": 3,
+        "Zhejiang": 6,
+        "Anhui": 6,
+        "Fujian": 8,
+        "Jiangxi": 7,
+        "Shandong": 5,
+        "Henan": 3,
+        "Hubei": 5,
+        "Hunan": 6,
+        "Guangdong": 9,
+        "Guangxi": 8,
+        "Hainan": 2,
+        "Chongqing": 3,
+        "Sichuan": 7,
+        "Guizhou": 3,
+        "Yunnan": 5,
+        "Xizang": 17,
+        "Shaanxi": 0,
+        "Gansu": 0,
+        "Qinghai": 1,
+        "Ningxia": 0,
+        "Xinjiang": 1,
+        "China Taiwan": 5
+      },
+      "allocation_vector": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        4,
+        8,
+        0,
+        3,
+        6,
+        6,
+        8,
+        7,
+        5,
+        3,
+        5,
+        6,
+        9,
+        8,
+        2,
+        3,
+        7,
+        3,
+        5,
+        17,
+        0,
+        0,
+        1,
+        0,
+        1,
+        5
+      ]
+    },
+    "weighted_one_station_counterexample": {
+      "from_province": "Gansu",
+      "to_province": "Shandong",
+      "regrets_pct": {
+        "Primary": 5.5184251345801405,
+        "45/45/10": 7.035252973063999,
+        "POWER": 12.006126987252763,
+        "Legacy": 12.846482375169522,
+        "AR(1)": 5.0641362377497945
+      },
+      "worst_regret_pct": 12.846482375169522,
+      "strictly_dominates_weighted": true
+    },
+    "weighted_efficiency_and_capture": {
+      "128": {
+        "relative_variance_efficiency_pct": 94.65281854865806,
+        "gain_captured_vs_GDP_pct": 96.27158050360994,
+        "gain_captured_vs_zero_pct": 98.51740002258866
+      },
+      "1024": {
+        "relative_variance_efficiency_pct": 99.54307425620331,
+        "gain_captured_vs_GDP_pct": 99.89216568838424,
+        "gain_captured_vs_zero_pct": 99.98230569002564
+      }
+    },
+    "primary_annual_sd_above_5": 21,
+    "primary_lower_worst_than_legacy": false,
+    "objective": "Sum of squared national shares times level variance times [lambda + (1-lambda)/(prior + baseline counts + additions)]. Cross-province covariance excluded. Hypothetical productivity and costs.",
+    "rules": "Stable largest remainders by ascending geographic code. Monetary quotas divide target spending by local unit cost, then cycle through affordable remainders. Equal variance retains shares and baseline. Weighted means national share times level SD. Primary inputs define the fixed simple plans. Integer minimax MIP minimizes maximum relative regret across the five rival uncertainty objectives. All plans tie at full irreducibility.",
+    "lambda_B128": [
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "irreducible_fraction": 0.0,
+        "optimal_variance": 0.16743897678355837,
+        "GDP_variance": 0.42114055097464825,
+        "value_variance": 0.19770833970455345,
+        "saving_GDP_pct": 60.24154491984842,
+        "saving_value_pct": 15.310109308604925,
+        "all_plans_tied": false
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "irreducible_fraction": 0.1,
+        "optimal_variance": 0.32088643907299885,
+        "GDP_variance": 0.5492178558449798,
+        "value_variance": 0.34812886570189444,
+        "saving_GDP_pct": 41.57392450773286,
+        "saving_value_pct": 7.825385744433932,
+        "all_plans_tied": false
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "irreducible_fraction": 0.25,
+        "optimal_variance": 0.5510576325071596,
+        "GDP_variance": 0.741333813150477,
+        "value_variance": 0.5737596546979058,
+        "saving_GDP_pct": 25.666734373641052,
+        "saving_value_pct": 3.956712885763858,
+        "all_plans_tied": false
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "irreducible_fraction": 0.5,
+        "optimal_variance": 0.9346762882307608,
+        "GDP_variance": 1.0615270753263057,
+        "value_variance": 0.9498109696912582,
+        "saving_GDP_pct": 11.949840003520585,
+        "saving_value_pct": 1.5934414260784013,
+        "all_plans_tied": false
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "irreducible_fraction": 0.75,
+        "optimal_variance": 1.3182949439543619,
+        "GDP_variance": 1.3817203375021343,
+        "value_variance": 1.3258622846846106,
+        "saving_GDP_pct": 4.59032061889112,
+        "saving_value_pct": 0.5707486228140879,
+        "all_plans_tied": false
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "irreducible_fraction": 0.9,
+        "optimal_variance": 1.5484661373885227,
+        "GDP_variance": 1.5738362948076317,
+        "value_variance": 1.5514930736806223,
+        "saving_GDP_pct": 1.6119946847591216,
+        "saving_value_pct": 0.19509827942182367,
+        "all_plans_tied": false
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "irreducible_fraction": 1.0,
+        "optimal_variance": 1.701913599677963,
+        "GDP_variance": 1.701913599677963,
+        "value_variance": 1.701913599677963,
+        "saving_GDP_pct": 0.0,
+        "saving_value_pct": 0.0,
+        "all_plans_tied": true
+      }
+    ],
+    "cost_B128": [
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "remote_multiplier": 1,
+        "optimal_variance": 0.16743897678355837,
+        "stations": 128,
+        "spent": 128,
+        "remote_stations": 29,
+        "Heilongjiang": 5,
+        "Xizang": 21,
+        "Qinghai": 2,
+        "Xinjiang": 1,
+        "GDP_stations": 128,
+        "GDP_spent": 128,
+        "GDP_variance": 0.42114055097464825,
+        "saving_GDP_pct": 60.24154491984842,
+        "value_stations": 128,
+        "value_spent": 128,
+        "value_variance": 0.19770833970455345,
+        "saving_value_pct": 15.310109308604925
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "remote_multiplier": 3,
+        "optimal_variance": 0.20078616480046602,
+        "stations": 102,
+        "spent": 128,
+        "remote_stations": 13,
+        "Heilongjiang": 2,
+        "Xizang": 11,
+        "Qinghai": 0,
+        "Xinjiang": 0,
+        "GDP_stations": 126,
+        "GDP_spent": 128,
+        "GDP_variance": 0.4285387588567968,
+        "saving_GDP_pct": 53.14632325531097,
+        "value_stations": 112,
+        "value_spent": 128,
+        "value_variance": 0.24363239390486638,
+        "saving_value_pct": 17.58642535899022
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "remote_multiplier": 5,
+        "optimal_variance": 0.22035642116584112,
+        "stations": 96,
+        "spent": 128,
+        "remote_stations": 8,
+        "Heilongjiang": 0,
+        "Xizang": 8,
+        "Qinghai": 0,
+        "Xinjiang": 0,
+        "GDP_stations": 128,
+        "GDP_spent": 128,
+        "GDP_variance": 0.4256423770281695,
+        "saving_GDP_pct": 48.229679877185326,
+        "value_stations": 108,
+        "value_spent": 128,
+        "value_variance": 0.2748535008342721,
+        "saving_value_pct": 19.827682566536055
+      }
+    ],
+    "prior_B128": [
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "prior": 0.1,
+        "optimal_variance": 0.19412774191091517,
+        "saving_GDP_pct": 70.25194257476828,
+        "saving_value_pct": 15.570811230479354
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "prior": 0.5,
+        "optimal_variance": 0.18072298016938906,
+        "saving_GDP_pct": 65.15324675924138,
+        "saving_value_pct": 15.429566571255272
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "prior": 1.0,
+        "optimal_variance": 0.16743897678355837,
+        "saving_GDP_pct": 60.24154491984842,
+        "saving_value_pct": 15.310109308604925
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "prior": 2.0,
+        "optimal_variance": 0.14678333841111751,
+        "saving_GDP_pct": 53.40919852542294,
+        "saving_value_pct": 15.2407737204731
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "prior": 5.0,
+        "optimal_variance": 0.10892799265372168,
+        "saving_GDP_pct": 42.63638188809098,
+        "saving_value_pct": 15.314082661125127
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "prior": 10.0,
+        "optimal_variance": 0.07791573123055204,
+        "saving_GDP_pct": 34.246264661288414,
+        "saving_value_pct": 14.949529447103338
+      },
+      {
+        "scenario": "Primary",
+        "budget": 128,
+        "prior": 25.0,
+        "optimal_variance": 0.043304849138124386,
+        "saving_GDP_pct": 24.256712571292958,
+        "saving_value_pct": 13.53778103617833
+      }
+    ]
+  },
+  "monetary": {
+    "N": 21,
+    "density": 0.8416271288620335,
+    "government_N": 19,
+    "government": 0.8694526493266497,
+    "parent_N": 18,
+    "parent_mean": 0.7956656346749225,
+    "leave_parent_out": {
+      "Chongqing": 0.8949168411901551,
+      "Fujian": 0.8557453969629767,
+      "Guangdong": 0.8527322089455013,
+      "Guangxi": 0.845952535906182,
+      "Guizhou": 0.8195871407532733,
+      "Hainan": 0.8512256149367637,
+      "Hebei": 0.8195871407532733,
+      "Heilongjiang": 0.8226003287707487,
+      "Hubei": 0.8489657239236572,
+      "Hunan": 0.825613516788224,
+      "Inner Mongolia": 0.7568405758204061,
+      "Jiangsu": 0.8467058329105509,
+      "Jiangxi": 0.8453440120098851,
+      "Qinghai": 0.8165739527357981,
+      "Shaanxi": 0.8241069227794862,
+      "Shanghai": 0.8527322089455013,
+      "Yunnan": 0.837666268858125,
+      "Zhejiang": 0.8881371681508358
+    },
+    "leave_parent_range": [
+      0.7568405758204061,
+      0.8949168411901551
+    ],
+    "total_vs_share": 0.6133341441397973,
+    "total_pearson": 0.26460275516124226,
+    "inverse_site": 0.838961038961039,
+    "inverse_parent": 0.8208140932178409,
+    "partial_site": 0.5746627940926269,
+    "partial_parent": 0.5169313050106643,
+    "partial_both": 0.49363860236571777,
+    "log_area": 0.6062375386649415,
+    "heavy": 0.7284562475467369,
+    "same_jurisdiction": 2,
+    "homepage_latest": 17,
+    "homepage_all": 28,
+    "records": 37,
+    "permutation": {
+      "draws": 20000,
+      "seed": 20261217,
+      "median": 0.6413016607866808,
+      "p975": 0.8273181668566512,
+      "at_least_observed": 306,
+      "p_one_sided": 0.015349232538373081,
+      "raw_fraction": 0.0153
+    },
+    "alternative_permutation": {
+      "draws": 20000,
+      "seed": 20261217,
+      "median": 0.6400008460589188,
+      "p975": 0.8273181668566512,
+      "at_least_observed": 296,
+      "p_one_sided": 0.014849257537123144,
+      "raw_fraction": 0.0148
+    },
+    "method": "Sort 18 parent names, permute numerator shares among them, preserve both areas and all site outcomes. PCG64 uniform random keys, alternative uses Generator.permutation. Upper-tail Monte Carlo p includes observed draw. Source tiers are supplied labels."
+  },
+  "bulletins": {
+    "reclassification": [
+      {
+        "model": "primary",
+        "metric": "arithmetic",
+        "rule": "Original",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 3,
+        "other_n": 7,
+        "fisher_p": 0.20454545454545459
+      },
+      {
+        "model": "primary",
+        "metric": "arithmetic",
+        "rule": "Exclude Qinghai",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 2,
+        "other_n": 6,
+        "fisher_p": 0.4545454545454546
+      },
+      {
+        "model": "primary",
+        "metric": "arithmetic",
+        "rule": "Same year only",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 1,
+        "other_n": 3,
+        "fisher_p": 0.375
+      },
+      {
+        "model": "primary",
+        "metric": "arithmetic",
+        "rule": "Lishui annual",
+        "annual_above": 1,
+        "annual_n": 6,
+        "other_above": 2,
+        "other_n": 6,
+        "fisher_p": 1.0
+      },
+      {
+        "model": "primary",
+        "metric": "log",
+        "rule": "Original",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 4,
+        "other_n": 7,
+        "fisher_p": 0.0808080808080808
+      },
+      {
+        "model": "primary",
+        "metric": "log",
+        "rule": "Exclude Qinghai",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 3,
+        "other_n": 6,
+        "fisher_p": 0.1818181818181818
+      },
+      {
+        "model": "primary",
+        "metric": "log",
+        "rule": "Same year only",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 2,
+        "other_n": 3,
+        "fisher_p": 0.10714285714285714
+      },
+      {
+        "model": "primary",
+        "metric": "log",
+        "rule": "Lishui annual",
+        "annual_above": 1,
+        "annual_n": 6,
+        "other_above": 3,
+        "other_n": 6,
+        "fisher_p": 0.5454545454545454
+      },
+      {
+        "model": "power",
+        "metric": "arithmetic",
+        "rule": "Original",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 3,
+        "other_n": 7,
+        "fisher_p": 0.20454545454545459
+      },
+      {
+        "model": "power",
+        "metric": "arithmetic",
+        "rule": "Exclude Qinghai",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 2,
+        "other_n": 6,
+        "fisher_p": 0.4545454545454546
+      },
+      {
+        "model": "power",
+        "metric": "arithmetic",
+        "rule": "Same year only",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 1,
+        "other_n": 3,
+        "fisher_p": 0.375
+      },
+      {
+        "model": "power",
+        "metric": "arithmetic",
+        "rule": "Lishui annual",
+        "annual_above": 1,
+        "annual_n": 6,
+        "other_above": 2,
+        "other_n": 6,
+        "fisher_p": 1.0
+      },
+      {
+        "model": "power",
+        "metric": "log",
+        "rule": "Original",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 3,
+        "other_n": 7,
+        "fisher_p": 0.20454545454545459
+      },
+      {
+        "model": "power",
+        "metric": "log",
+        "rule": "Exclude Qinghai",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 2,
+        "other_n": 6,
+        "fisher_p": 0.4545454545454546
+      },
+      {
+        "model": "power",
+        "metric": "log",
+        "rule": "Same year only",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 1,
+        "other_n": 3,
+        "fisher_p": 0.375
+      },
+      {
+        "model": "power",
+        "metric": "log",
+        "rule": "Lishui annual",
+        "annual_above": 1,
+        "annual_n": 6,
+        "other_above": 2,
+        "other_n": 6,
+        "fisher_p": 1.0
+      },
+      {
+        "model": "legacy",
+        "metric": "arithmetic",
+        "rule": "Original",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 4,
+        "other_n": 7,
+        "fisher_p": 0.0808080808080808
+      },
+      {
+        "model": "legacy",
+        "metric": "arithmetic",
+        "rule": "Exclude Qinghai",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 3,
+        "other_n": 6,
+        "fisher_p": 0.1818181818181818
+      },
+      {
+        "model": "legacy",
+        "metric": "arithmetic",
+        "rule": "Same year only",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 2,
+        "other_n": 3,
+        "fisher_p": 0.10714285714285714
+      },
+      {
+        "model": "legacy",
+        "metric": "arithmetic",
+        "rule": "Lishui annual",
+        "annual_above": 1,
+        "annual_n": 6,
+        "other_above": 3,
+        "other_n": 6,
+        "fisher_p": 0.5454545454545454
+      },
+      {
+        "model": "legacy",
+        "metric": "log",
+        "rule": "Original",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 5,
+        "other_n": 7,
+        "fisher_p": 0.027777777777777773
+      },
+      {
+        "model": "legacy",
+        "metric": "log",
+        "rule": "Exclude Qinghai",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 4,
+        "other_n": 6,
+        "fisher_p": 0.0606060606060606
+      },
+      {
+        "model": "legacy",
+        "metric": "log",
+        "rule": "Same year only",
+        "annual_above": 0,
+        "annual_n": 5,
+        "other_above": 2,
+        "other_n": 3,
+        "fisher_p": 0.10714285714285714
+      },
+      {
+        "model": "legacy",
+        "metric": "log",
+        "rule": "Lishui annual",
+        "annual_above": 1,
+        "annual_n": 6,
+        "other_above": 4,
+        "other_n": 6,
+        "fisher_p": 0.24242424242424238
+      }
+    ],
+    "annual_parent_site_ratio": {
+      "min": 6.181055993528257,
+      "median": 11.342372668634622,
+      "max": 90.85539049707592
+    },
+    "Lishui_nominal_pct": 7.523823586688327,
+    "Lishui_reported_pct": 5.12,
+    "Shenzhen_total_pct": 1.0,
+    "Shenzhen_regulating_pct": -1.8,
+    "Shenzhen_source": "https://meeb.sz.gov.cn/xxgk/qt/tzgg/content/post_10359115.html",
+    "Lishui_source": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1756/site/attach/-1/1912191801239495683.pdf#page=4",
+    "interpretation": "Parent screens only. Dependence makes Fisher tests illustrative. Park rows share one interval and are outside both groups."
+  },
+  "caravan": {
+    "N": 2478,
+    "positive": 185,
+    "extreme": 33,
+    "mean_difference": 2.9547314511901006,
+    "bootstrap_draws": 10000,
+    "CI95": [
+      1.0969206115310715,
+      5.075842275234755
+    ],
+    "p_high": 0.14982848568149687,
+    "p_zero": 0.3402674046202455,
+    "error_positive": 0.004552626717160249,
+    "error_all": 0.01731123882322132,
+    "GMS_positive": 0.20676544596241828,
+    "GMS_all": 0.9984106320837904,
+    "bins": [
+      {
+        "group": "Zero",
+        "DoR": "0",
+        "N": 2293,
+        "mean": 1.3944776161774832,
+        "Q25": 0.3577625674918006,
+        "median": 0.7504449580938322,
+        "Q75": 1.2890124413515323,
+        "P90": 2.209935675809418,
+        "P95": 3.4256035550162185,
+        "maximum": 99.04987126529872,
+        "drop1": 1.3518705508855453,
+        "drop2": 1.3155154746028361,
+        "drop3": 1.2799779658317
+      },
+      {
+        "group": "Low",
+        "DoR": "(0, 0.05)",
+        "N": 28,
+        "mean": 0.8584488494861049,
+        "Q25": 0.19815532479717346,
+        "median": 0.9695477245148634,
+        "Q75": 1.3975636552049164,
+        "P90": 1.6084701267330694,
+        "P95": 1.7816542858670295,
+        "maximum": 2.1604443653685554,
+        "drop1": 0.8102267933423105,
+        "drop2": 0.7703489869202098,
+        "drop3": 0.7347547244929009
+      },
+      {
+        "group": "Moderate",
+        "DoR": "[0.05, 0.20)",
+        "N": 67,
+        "mean": 1.483627079181712,
+        "Q25": 0.5597839782575483,
+        "median": 0.9895561455186321,
+        "Q75": 1.2850786850376494,
+        "P90": 1.677257264659986,
+        "P95": 1.837113058762722,
+        "maximum": 32.36420853929712,
+        "drop1": 1.0157394813011755,
+        "drop2": 0.946563415214036,
+        "drop3": 0.9220689852795849
+      },
+      {
+        "group": "High",
+        "DoR": "[0.20, 0.50)",
+        "N": 57,
+        "mean": 0.9542609916056284,
+        "Q25": 0.23412529426064355,
+        "median": 0.6013866718126181,
+        "Q75": 1.6532166382078683,
+        "P90": 2.297296639820103,
+        "P95": 2.7731512483901914,
+        "maximum": 3.56996739315154,
+        "drop1": 0.9075519487208801,
+        "drop2": 0.8726104437188544,
+        "drop3": 0.8371766334635526
+      },
+      {
+        "group": "Extreme",
+        "DoR": "≥ 0.50",
+        "N": 33,
+        "mean": 3.908992442795729,
+        "Q25": 0.29271356203642673,
+        "median": 0.7387329521585262,
+        "Q75": 6.696634325429549,
+        "P90": 14.328518521962048,
+        "P95": 16.6463775722121,
+        "maximum": 20.26327188816387,
+        "drop1": 3.3979212101279743,
+        "drop2": 2.914647581167573,
+        "drop3": 2.4954349400369407
+      }
+    ]
+  },
+  "lojo": {
+    "sites": 1880,
+    "Chinese_sites": 0,
+    "edge_pairs": 23,
+    "range_km": 20.363356697038633,
+    "nearby": 57,
+    "minimum_km": 4.027451080462672,
+    "wins": 10,
+    "ties": 0,
+    "losses": 20,
+    "sign_p": 0.09873714670538905,
+    "mean_gain": 305.0770307898325,
+    "median_gain": -224.97724781723613,
+    "drop_top_wins": [
+      184.09992667981987,
+      82.14070311141525,
+      -21.518968496545334,
+      -108.79674677701367
+    ],
+    "largest_wins": [
+      "-8_-15",
+      "-6_-11",
+      "-7_-15",
+      "10_-1"
+    ],
+    "frozen_bootstrap": {
+      "ci_high": 749.194551,
+      "ci_low": -81.593895,
+      "excludes_zero_positively": false,
+      "mean": 305.077031,
+      "wins_ties_losses": "10W/0T/20L"
+    },
+    "methods": [
+      {
+        "method": "Selected fixed",
+        "N": 30,
+        "covered": 17,
+        "coverage": 0.5666666666666667,
+        "negative_lower": 3,
+        "mean_width": 125.58821935920213,
+        "median_width": 123.14835969416816,
+        "mean_winkler": 865.5564205129602,
+        "median_winkler": 173.39362186063798
+      },
+      {
+        "method": "Equal weights",
+        "N": 30,
+        "covered": 20,
+        "coverage": 0.6666666666666666,
+        "negative_lower": 3,
+        "mean_width": 204.44729969040026,
+        "median_width": 204.0898868325076,
+        "mean_winkler": 1369.7197522476547,
+        "median_winkler": 229.0558219577916
+      },
+      {
+        "method": "Student t",
+        "N": 30,
+        "covered": 29,
+        "coverage": 0.9666666666666667,
+        "negative_lower": 0,
+        "mean_width": 278.8272686518433,
+        "median_width": 243.42350430219506,
+        "mean_winkler": 400.66599349333194,
+        "median_winkler": 261.95882051790124
+      },
+      {
+        "method": "Linear CovFloor Jackknife+",
+        "N": 30,
+        "covered": 29,
+        "coverage": 0.9666666666666667,
+        "negative_lower": 18,
+        "mean_width": 465.86773401914473,
+        "median_width": 470.2295332466914,
+        "mean_winkler": 597.9817378945861,
+        "median_winkler": 471.0615239589482
+      },
+      {
+        "method": "Zero-clipped linear CovFloor Jackknife+",
+        "N": 30,
+        "covered": 29,
+        "coverage": 0.9666666666666667,
+        "negative_lower": 0,
+        "mean_width": 393.5137337435973,
+        "median_width": 397.2288843541995,
+        "mean_winkler": 525.6277376190386,
+        "median_winkler": 400.0829490745923
+      },
+      {
+        "method": "Log CovFloor Jackknife+",
+        "N": 30,
+        "covered": 29,
+        "coverage": 0.9666666666666667,
+        "negative_lower": 0,
+        "mean_width": 448.2666785856028,
+        "median_width": 396.9584115129804,
+        "mean_winkler": 560.4793897231278,
+        "median_winkler": 406.2084495969061
+      },
+      {
+        "method": "Log without variance floor",
+        "N": 30,
+        "covered": 29,
+        "coverage": 0.9666666666666667,
+        "negative_lower": 0,
+        "mean_width": 3671.3650359192743,
+        "median_width": 547.8860045086572,
+        "mean_winkler": 3756.417181029682,
+        "median_winkler": 577.2033262834279
+      }
+    ]
+  },
+  "methods": {
+    "weights": "Equal mean of three national biophysical shares. Local weights are the corresponding within-jurisdiction fractions. The 45/45/10 case changes both.",
+    "annual": "Full-period sample SDs, matched correlations. Water uses log runoff differences times 100. Vegetation averages arithmetic shortwave and root wetness changes. Urban uses shortwave changes. POWER alone averages all three arithmetic changes including precipitation.",
+    "ar": "Lag-one Pearson coefficients on log runoff, mean log shortwave and wetness, and shortwave levels. Detrending removes linear fits. Independent OLS starts at two observations with known variance. AR slope variance uses the exact Toeplitz covariance.",
+    "evidence": "No monitoring response function is identified. Weather fractions, baseline credits and relative costs are scenarios. National synchronous variability is measured separately from the separable allocation criterion. Bulletin and tower evidence cannot identify local accounting errors.",
+    "seed": "Each simulation starts a fresh PCG64 stream at 20261217. Caravan draws all Extreme resamples before High resamples. Percentile intervals use linear interpolation.",
+    "labels": {
+      "Primary": "V2_Primary_MatchedFullCov_NoEC",
+      "Water–forest only": "V2_MatchedWF_Only_NoEC",
+      "Independent channels": "V2_ZeroCov_NoEC",
+      "45/45/10": "V2_Consistent_45_45_10_MatchedFullCov",
+      "POWER": "V2_Power24yr_NoShape",
+      "Tower scaled": "V2_Legacy_EC8244_MatchedFullCov",
+      "Legacy": "V2_Legacy_EC8244_ProxyCov_Shaped",
+      "Shape adjusted": "V2_ShapeAdjusted_MatchedFullCov",
+      "AR(1)": "V2_AR1_Stationary_LevelAdj"
+    }
+  },
+  "checks": [
+    "Geographic order, GDP and census total",
+    "National and local weights",
+    "EC leave-province-out",
+    "Urban range censoring",
+    "Annual support",
+    "Frozen series and legacy SD parity",
+    "Matched matrices, signs and spatial attenuation",
+    "Mainland legacy synchrony",
+    "Full covariance quadratic forms",
+    "AR feasibility and legacy cadence",
+    "Station and remote supports",
+    "Exact integer minimax-regret MIP converged",
+    "Minimax MIP convex step order",
+    "Minimax MIP budget feasibility",
+    "Minimax MIP objective parity",
+    "One-station dominance over Weighted proportional",
+    "All Bellman, marginal and KKT certificates",
+    "Regret matrix, MIP, comparators and monetary balance",
+    "Legacy GDP frontier",
+    "Bulletin raw values and identities",
+    "Monetary denominator checks",
+    "Fourteen contrasts and legacy reclassifications",
+    "Caravan strata and associations",
+    "LOJO physical bounds, influence and boundary support",
+    "Ten table pairs",
+    "Protected input hashes unchanged"
+  ],
+  "output_sha256": {
+    "data/v2_ec_holdouts.csv": "5a159a7702ba8a1217c94f67c7958c374d256315114390e8361cae57a6758d9c",
+    "data/v2_matched_covariance.csv": "7d38540760f9bda313705aeb55c004331d8ec3e4246bdda6220b995a0548d04d",
+    "data/v2_matched_changes.csv": "ff6517b68663f72fde7f73c316f80c2450c1c1315395354903dfaac05478c4fe",
+    "data/v2_lag1_autocorrelations.csv": "322045838e82cfb59f54a0e0b08fd2b96152160dda46ae0f692bd8603b3f3a8a",
+    "data/v2_power_and_cadences.csv": "6ede8907b70e0ca1ef30e97bcb803dd1a6b5393f5900a26dfab187ea64772619",
+    "data/v2_ar1_diagnostics.csv": "e5c9ff034c48056edb57bb180c271c4c6ce7ca8f28cb62a3eb0bf691b7562b97",
+    "data/v2_uncertainty_specifications.csv": "a413b398d7542ddb265402cf2c3536fa4cfe06a48219acb79236b2827a60f975",
+    "data/v2_covariance_matrices.csv": "3ed22ff5e8e5bef98be288ee3c1f3e3f29c1402f95ed5bc46e98973992b3fc8c",
+    "data/v2_allocation_certificates.csv": "e32046fc7a4f1b67d5ccbc7462e17919a32e12d0ace77fcb3a09b27c8a50eb0d",
+    "data/v2_allocation_plans.csv": "89a69e268ddec708f7207851dbe00f24a822c9271be313d110fe92dfb370ffde",
+    "data/v2_allocation_contributions.csv": "e609b4b7e4d51c2e93cca92a59e148cddf7932cf4769277f868decfac4c3f2d4",
+    "data/v2_table2_comparators.csv": "6ac39172be0aeaf2f8f52d8a71c4f2c803fc5808f598d31f6a7014e2a742f5e0",
+    "data/v2_irreducible_lambda_sensitivity.csv": "4da31ca54d324adfd3180f2a42810720c51df34b4f65bdddc50abee95334857b",
+    "data/v2_heterogeneous_cost_dp.csv": "7c2ee6cd9988f744d94845630fcef7a3c676ab76fde50373a449af180446b09c",
+    "data/v2_baseline_prior_sensitivity.csv": "70d8acfa0dbc1925d347791cd6c37caa099afe186ae80717e20f859ec69964d4",
+    "data/v2_cross_spec_regret_B128.csv": "2e264476e9663ab1388292361ba9d3053fb4bac4f1dc0078e7c77b2db3c4efb4",
+    "data/v2_full_regret_benchmark_B128.csv": "17f0fb5fd3081744b6a1bbdf9c34fdeebeb232a9b9a1ee25d04603d9a8d2d123",
+    "data/v2_monetary_validation.json": "bcd2c71d405689ca62829d2b4ef99afb0578afc09bf575ff2a724d0a502cefc2",
+    "data/v2_bulletin_provenance.csv": "d96696835a5392aaf887fa3e3bcea01dc497dcbd9d0279cc009854492b901b89",
+    "data/v2_bulletin_sensitivity.csv": "29cc8d9d43d05b22afa513f9dbf46f13905db2ebf7fe85cf42c05814880706ab",
+    "data/v2_table3_all14_contrasts.csv": "a675e8ce2dc37e99672ef38e21c0cd90a946779fa0f4e7816f2c58f699c9e21e",
+    "data/v2_caravan_tests.json": "c497bee2fb4c1676fe7cb99b7ceaff270d84e1c75d97fcca212b8b198f08a812",
+    "data/v2_tableS3_caravan_quantiles.csv": "b4611043895a0d3850f8a73fa32fb8d7caa7e39f400f8f1e96212df3224fbd07",
+    "data/v2_lojo_clipped_intervals.csv": "aeab448d9b199c5d237f4608be3eeeccf0b206d942e325006150145194277121",
+    "data/v2_lojo_boundary_sites.csv": "3dffde4756807a91c99cab690aecfcaa57f75f80d00acf8c56a8a00e08123667",
+    "data/v2_lojo_influence.json": "3e81c1d1c213c462aebc051b30267fef02e442ce28d3823e42f750b0d13c0880",
+    "data/v2_tableS4_lojo_with_clipped.csv": "6a5b1d81452e14aab361b295f6f7fe744d19aa8308c5d7170a6a0127a707a503",
+    "tables/Table1_China32_v2_Audit_Ledger.csv": "8395e8b9ba34db7feccd9c3020d4e327b385ec81952aac1cb74b75da6ef78bf0",
+    "tables/Table1_China32_v2_Audit_Ledger.md": "d5fb0fadc7163e651dc538a1f0e0b1cd1e4a8dea2925de907e1fec5e8a05ab10",
+    "tables/Table2_v2_MultiComparator_VoI_Frontier.csv": "dc81e0de6b2fa42f7a2bca135edcbcf5bd0431bf0e36bd039995198ecc4220db",
+    "tables/Table2_v2_MultiComparator_VoI_Frontier.md": "d13e03b04c3aab0a1ed535de318f281fee6e61a806afd0517e946261cf41b340",
+    "tables/Table3_v2_CrossSpec_Regret_and_Cost_Sensitivity.csv": "4f4a8eb8e914cc69c8d0ddb6758d3178669438161440c3ed51e32bb71d9c1b89",
+    "tables/Table3_v2_CrossSpec_Regret_and_Cost_Sensitivity.md": "13ec809a96203748a0ca7bcf8913d4849839317e60bec77188945c133cc89530",
+    "tables/Table4_v2_All14_GEP_Contrasts.csv": "6a18a5d12ed8c77a85d5831fd977166ef6a0ef630cb365655f56ae17f395cbc7",
+    "tables/Table4_v2_All14_GEP_Contrasts.md": "082a239a47b2d81de54b116cd637ddd40732f536863f7a166ac1363199f6ab67",
+    "tables/TableS1_Matched_Covariance.csv": "f92c6b33e8f8da32661e60f3acd698934177f448b522ab1f724ef420bd632215",
+    "tables/TableS1_Matched_Covariance.md": "b4e47cfb037771bf324f692f057d2ef8d08f26656fcbc0d5145ecf3827179cd0",
+    "tables/TableS2_Power_and_Cadence.csv": "6ae4e4e87c70d1c0a4b494784648b367ed67829b6c8f5088281453c8bca42e1b",
+    "tables/TableS2_Power_and_Cadence.md": "1f2d4552d5f5f1d5cab71c6bb7a303ee6e0d17bea9b81a418c4cc69fdb6a00f3",
+    "tables/TableS3_Caravan_Quantiles.csv": "2701cbde2dd30f4f3575fcdf44df154e230b9b510c8f0c89c040715230f39228",
+    "tables/TableS3_Caravan_Quantiles.md": "ba40045062537c9b9ab30a46e3ca7405de7a7ddfae7cf990934206a54965a434",
+    "tables/TableS4_LOJO_Intervals.csv": "05de8380514b2a4c31c2698735094192dc2d07b9b30f3b2ff732a81bb86d3fdc",
+    "tables/TableS4_LOJO_Intervals.md": "dc167d126da7f032b1f2070396e65f28ad23e5525c7d3bd6784c8ba545d75365",
+    "tables/TableS5_Weather_and_Prior.csv": "e461f8b9c1c90d85c4f878e836e9508da5f49b30162055171b899ae6b7ce7aa4",
+    "tables/TableS5_Weather_and_Prior.md": "71505db576c4193ccc791092444f965b8d65af50fbdadbff0601b1d13b7e8233",
+    "tables/TableS6_Monetary_Validation.csv": "300923ff8708843195094f80e4ed66b7dc389a9808e2778204543644b39266ac",
+    "tables/TableS6_Monetary_Validation.md": "1fc2563711bd153bc776ad93385bd15ac5daa91517eae5a5d5709588a01af7ff",
+    "data/v2_covariance_diagnostics.json": "e105e5408248b57d65c32407c42d78fdad6599ef01a57fd3a1e0e288d87c55b9",
+    "data/v2_bulletin_screening.json": "9259f8fd103b70ce6b8fc773fc40e63a1e1367a9ef3d83e190541ffda639ddc5",
+    "data/v2_allocation_summary.json": "d9b4ac6d3a8f85cb9e79345642fc1af2166e6c7541fc7b403ce3cbc9145f36de"
+  },
+  "manifest_scope": "Public release summary omitting internal local workspace paths; all archive file hashes are verified via SHA256SUMS.txt.",
+  "release_version": "1.0.0"
+}

@@ -1,0 +1,38 @@
+record_id,site,parent_province,year,scope,gep_bn_cny,area_km2,parent_poly_area_km2,latest_verified_total,government_tier,source_url,homepage
+SZ_2020_ORIG,Shenzhen,Guangdong,2020,total,130.382,1997.0,181438.2148226606,False,True,https://meeb.sz.gov.cn/xxgk/qt/tzgg/content/post_10359115.html,False
+SZ_2020_REV,Shenzhen,Guangdong,2020,total,135.037,1997.0,181438.2148226606,False,True,https://meeb.sz.gov.cn/xxgk/qt/tzgg/content/post_10359115.html,False
+SZ_2021,Shenzhen,Guangdong,2021,total,136.387,1997.0,181438.2148226606,False,True,https://meeb.sz.gov.cn/xxgk/qt/tzgg/content/post_10359115.html,False
+SZ_2023_PRIOR,Shenzhen,Guangdong,2023,total,165.605,1997.0,181438.2148226606,False,False,https://www.sz.gov.cn/,True
+SZ_2023_IMP,Shenzhen,Guangdong,2023,total,140.305,1997.0,181438.2148226606,False,True,https://www.sz.gov.cn/,True
+SZ_2024,Shenzhen,Guangdong,2024,total,142.918,1997.0,181438.2148226606,True,True,https://www.sz.gov.cn/,True
+LS_2017,Lishui,Zhejiang,2017,total,467.289,17298.0,106919.90657605178,False,True,https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3657/site/attach/0/a3c9c7ae31784e6caa8aff376474007c.pdf#page=246,False
+LS_2018,Lishui,Zhejiang,2018,total,502.447,17298.0,106919.90657605178,False,True,https://www.thegpsc.org/,True
+LS_2019,Lishui,Zhejiang,2019,total,411.021,17298.0,106919.90657605178,False,False,https://www.ecologica.cn/,True
+LS_2020,Lishui,Zhejiang,2020,total,402.119,17298.0,106919.90657605178,True,False,https://www.lsu.edu.cn/,True
+BJ_2024,Beijing,Beijing,2024,comparable_gep_r,373.18,16410.5,16421.487149649205,False,True,https://www.beijing.gov.cn/,True
+BJ_YQ_2024,Yanqing,Beijing,2024,comparable_gep_r,50.076,1993.8,16421.487149649205,False,True,https://www.beijing.gov.cn/,True
+BJ_MTG_2023,Mentougou,Beijing,2023,comparable_gep_r,35.749,1447.8,16421.487149649205,False,True,https://www.beijing.gov.cn/,True
+BJ_MTG_2024,Mentougou,Beijing,2024,comparable_gep_r,35.97,1447.8,16421.487149649205,False,True,https://www.beijing.gov.cn/,True
+HN_NP_2019,Hainan Tropical Rainforest NP,Hainan,2019,total,204.513,4269.0,42268.58115611206,False,True,https://www.people.com.cn/,True
+HN_NP_2024,Hainan Tropical Rainforest NP,Hainan,2024,total,208.966,4269.0,42268.58115611206,True,True,https://www.chinanews.com.cn/,True
+QH_2015,Qinghai,Qinghai,2015,total,185.4,717480.0,696953.6120886661,True,False,https://doi.org/10.1073/pnas.1911439117,False
+QH_2023_UNV,Qinghai,Qinghai,2023,total,4800.0,717480.0,696953.6120886661,False,False,https://cn.chinagate.cn/news/2025-12/23/content_118204180.shtml,False
+NM_2019,Inner Mongolia,Inner Mongolia,2019,total,4480.0,1145120.0,1146244.2532853698,True,True,https://www.mee.gov.cn/ywdt/dfnews/202010/t20201014_803105.shtml,False
+NM_XA_2020,Hinggan League,Inner Mongolia,2020,total,471.87,55131.0,1146244.2532853698,True,True,https://www.people.com.cn/,True
+NM_HL_2023,Hulunbuir,Inner Mongolia,2023,total,700.23,252800.0,1146244.2532853698,True,True,https://www.news.cn/,True
+HB_CD,Chengde,Hebei,2023,total,381.3,39702.4,188552.4860957327,True,True,https://www.ifeng.com/,True
+HLJ_YC,Yichun,Heilongjiang,2023,total,424.0,32800.0,452934.67638794775,True,True,https://www.forestry.gov.cn/,True
+SH_CM_2024,Chongming,Shanghai,2024,total,66.7,1413.0,7949.641593044442,True,True,https://www.shanghai.gov.cn/,True
+JS_CS,Changshu,Jiangsu,2021,total,172.275,1276.3,103631.47225747634,True,True,https://www.suzhou.gov.cn/,True
+FJ_NP_2023,Nanping,Fujian,2023,total,1241.121,26280.0,124624.99620550979,True,True,https://www.ruc.edu.cn/,True
+JX_FZ,Fuzhou,Jiangxi,2019,total,390.735,18798.0,166894.02590066814,True,True,https://www.ndrc.gov.cn/,True
+JX_SY,Shangyou,Jiangxi,2022,total,59.478,1543.0,166894.02590066814,True,True,https://www.forestry.gov.cn/,True
+HB_SNJ,Shennongjia,Hubei,2021,total,82.03,3253.0,186015.7790417978,True,True,https://www.hubei.gov.cn/,True
+HN_HH,Huaihua,Hunan,2022,total,471.62,27573.0,211984.6076413703,True,True,https://www.hunan.gov.cn/,True
+GX_GL,Guilin,Guangxi,2023,total,700.0,27667.0,237451.29825875626,True,True,https://www.sohu.com/,True
+CQ_WL,Wulong,Chongqing,2023,total,240.2,2901.3,82415.07251377963,True,True,https://www.ifeng.com/,True
+GZ_TR_2023,Tongren,Guizhou,2023,total,325.055,18002.0,176198.1783170926,True,True,https://www.tongren.gov.cn/2025/1215/342567.shtml,False
+GZ_TR_ALT,Tongren,Guizhou,2023,total,533.3,18002.0,176198.1783170926,False,True,https://www.tongren.gov.cn/,True
+YN_PE_2025,Pu'er,Yunnan,2025,total,850.846,45000.0,383288.01616652636,True,True,https://sft.yn.gov.cn/yfzs/Pages_6_9973.aspx,False
+SN_SL_2023,Shangluo,Shaanxi,2023,total,150.551,19587.0,205612.03808515065,True,True,https://www.qq.com/,True
+TW_FOREST,China Taiwan,China Taiwan,2020,forest_subset,172.334,36197.0,38292.11645781667,False,False,https://www.mdpi.com/,True

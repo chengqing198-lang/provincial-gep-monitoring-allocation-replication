@@ -1,0 +1,112 @@
+{
+  "sites": 1880,
+  "Chinese_sites": 0,
+  "edge_pairs": 23,
+  "range_km": 20.363356697038633,
+  "nearby": 57,
+  "minimum_km": 4.027451080462672,
+  "wins": 10,
+  "ties": 0,
+  "losses": 20,
+  "sign_p": 0.09873714670538905,
+  "mean_gain": 305.0770307898325,
+  "median_gain": -224.97724781723613,
+  "drop_top_wins": [
+    184.09992667981987,
+    82.14070311141525,
+    -21.518968496545334,
+    -108.79674677701367
+  ],
+  "largest_wins": [
+    "-8_-15",
+    "-6_-11",
+    "-7_-15",
+    "10_-1"
+  ],
+  "frozen_bootstrap": {
+    "ci_high": 749.194551,
+    "ci_low": -81.593895,
+    "excludes_zero_positively": false,
+    "mean": 305.077031,
+    "wins_ties_losses": "10W/0T/20L"
+  },
+  "methods": [
+    {
+      "method": "Selected fixed",
+      "N": 30,
+      "covered": 17,
+      "coverage": 0.5666666666666667,
+      "negative_lower": 3,
+      "mean_width": 125.58821935920213,
+      "median_width": 123.14835969416816,
+      "mean_winkler": 865.5564205129602,
+      "median_winkler": 173.39362186063798
+    },
+    {
+      "method": "Equal weights",
+      "N": 30,
+      "covered": 20,
+      "coverage": 0.6666666666666666,
+      "negative_lower": 3,
+      "mean_width": 204.44729969040026,
+      "median_width": 204.0898868325076,
+      "mean_winkler": 1369.7197522476547,
+      "median_winkler": 229.0558219577916
+    },
+    {
+      "method": "Student t",
+      "N": 30,
+      "covered": 29,
+      "coverage": 0.9666666666666667,
+      "negative_lower": 0,
+      "mean_width": 278.8272686518433,
+      "median_width": 243.42350430219506,
+      "mean_winkler": 400.66599349333194,
+      "median_winkler": 261.95882051790124
+    },
+    {
+      "method": "Linear CovFloor Jackknife+",
+      "N": 30,
+      "covered": 29,
+      "coverage": 0.9666666666666667,
+      "negative_lower": 18,
+      "mean_width": 465.86773401914473,
+      "median_width": 470.2295332466914,
+      "mean_winkler": 597.9817378945861,
+      "median_winkler": 471.0615239589482
+    },
+    {
+      "method": "Zero-clipped linear CovFloor Jackknife+",
+      "N": 30,
+      "covered": 29,
+      "coverage": 0.9666666666666667,
+      "negative_lower": 0,
+      "mean_width": 393.5137337435973,
+      "median_width": 397.2288843541995,
+      "mean_winkler": 525.6277376190386,
+      "median_winkler": 400.0829490745923
+    },
+    {
+      "method": "Log CovFloor Jackknife+",
+      "N": 30,
+      "covered": 29,
+      "coverage": 0.9666666666666667,
+      "negative_lower": 0,
+      "mean_width": 448.2666785856028,
+      "median_width": 396.9584115129804,
+      "mean_winkler": 560.4793897231278,
+      "median_winkler": 406.2084495969061
+    },
+    {
+      "method": "Log without variance floor",
+      "N": 30,
+      "covered": 29,
+      "coverage": 0.9666666666666667,
+      "negative_lower": 0,
+      "mean_width": 3671.3650359192743,
+      "median_width": 547.8860045086572,
+      "mean_winkler": 3756.417181029682,
+      "median_winkler": 577.2033262834279
+    }
+  ]
+}

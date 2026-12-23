@@ -1,0 +1,592 @@
+{
+  "covariance": {
+    "proxy_positive": 0,
+    "matched_positive": 22,
+    "rank_agreement": 0.08357771260997067,
+    "median_fu": 0.5139442065528734,
+    "median_fu_full": 0.4323682995246475,
+    "max_water_sd_discrepancy": 0.0,
+    "attenuation": {
+      "attenuation_p": {
+        "min": 1.0103979296137497,
+        "median": 1.1507047854799837,
+        "max": 2.7805195547066806
+      },
+      "attenuation_sw": {
+        "min": 1.0074819065090714,
+        "median": 1.0501495665353713,
+        "max": 1.6090382680584128
+      },
+      "attenuation_wet": {
+        "min": 1.0117560573190925,
+        "median": 1.1404110337374531,
+        "max": 1.995031727576103
+      }
+    }
+  },
+  "synchrony": {
+    "primary": {
+      "median_pair_r": 0.19676377484469404,
+      "national_sd": 5.189180251924053,
+      "diagonal_sd": 2.110475200402483,
+      "sd_ratio": 2.4587733847497653,
+      "variance_ratio": 6.045566557553817
+    },
+    "legacy": {
+      "median_pair_r": 0.1879496759026896,
+      "national_sd": 5.919302027364354,
+      "diagonal_sd": 2.811618710577942,
+      "sd_ratio": 2.1053004111455826,
+      "variance_ratio": 4.43228982116976
+    }
+  },
+  "urban_variogram": [
+    {
+      "cap_km": 5000,
+      "range_km": 4999.999999999999,
+      "nugget": 0.8197492181638847,
+      "partial_sill": 0.274781572495518,
+      "hit": true,
+      "cost": 0.6555744417916426,
+      "weighted_SSE": 0.9950067765348863,
+      "half_weighted_SSE": 0.49750338826744317
+    },
+    {
+      "cap_km": 10000,
+      "range_km": 9999.999999999962,
+      "nugget": 0.8180686112652557,
+      "partial_sill": 0.5434256401650106,
+      "hit": true,
+      "cost": 0.6551309043002885,
+      "weighted_SSE": 0.9943335916432691,
+      "half_weighted_SSE": 0.49716679582163453
+    },
+    {
+      "cap_km": 100000,
+      "range_km": 99999.99999999999,
+      "nugget": 0.8167443032312619,
+      "partial_sill": 5.3454238391758855,
+      "hit": true,
+      "cost": 0.6547206889302526,
+      "weighted_SSE": 0.993710981841842,
+      "half_weighted_SSE": 0.496855490920921
+    }
+  ],
+  "ec": {
+    "eligible": 32,
+    "provinces": 13,
+    "kappa": 8.24354364490104,
+    "loo_rho": -0.23684693340222915,
+    "MedAE_pp": 11.762776705593415,
+    "MAE_pp": 12.887190614131793,
+    "constant_MAE_pp": 7.984117692072132,
+    "worse_pct": 61.41032874462997,
+    "province_bootstrap_draws": 20000,
+    "CI95": [
+      4.792763039660582,
+      14.860904855264511
+    ],
+    "province_medians": {
+      "Gansu": 50.21354422402858,
+      "Guangdong": 2.6434727125419766,
+      "Hebei": 24.081835473948104,
+      "Heilongjiang": 11.144648766126652,
+      "Hunan": 1.8324796244338535,
+      "Inner Mongolia": 11.950459729211964,
+      "Jiangxi": 4.792763039660582,
+      "Jilin": 7.389963740114197,
+      "Liaoning": 8.24354364490104,
+      "Qinghai": 20.940089841414437,
+      "Shandong": 3.0999875290566963,
+      "Xizang": 14.860904855264511,
+      "Yunnan": 7.907977156199439
+    }
+  },
+  "ar1": {
+    "formula": "Diagonal A. Cij = Dij/(2-ai-aj), innovation covariance C-ACA. D is the annual difference covariance. Direct results with negative innovation eigenvalues are algebraic diagnostics only. Feasible fits contract the spread of the three persistence coefficients toward their mean by bisection, retaining D. AR(1) allocation uses the feasible fit.",
+    "invalid_direct": {
+      "primary_detrended_direct": [
+        "Chongqing",
+        "Qinghai"
+      ],
+      "primary_stationary_direct": [
+        "Tianjin",
+        "Jilin",
+        "Heilongjiang",
+        "Chongqing",
+        "Guizhou",
+        "Gansu",
+        "Qinghai"
+      ]
+    },
+    "lag_summary": {
+      "runoff": {
+        "min": -0.21026179653346805,
+        "median": 0.03529303896854002,
+        "max": 0.40659600093100373
+      },
+      "log_runoff": {
+        "min": -0.21802263762595991,
+        "median": 0.018705867147961054,
+        "max": 0.34491175949776515
+      },
+      "precipitation": {
+        "min": -0.17370073163657992,
+        "median": 0.27629587830574903,
+        "max": 0.6211487850196117
+      },
+      "shortwave": {
+        "min": -0.3699772633644385,
+        "median": 0.11714116651041151,
+        "max": 0.7519378228086231
+      },
+      "wetness": {
+        "min": 0.10025711871052519,
+        "median": 0.46360273478019676,
+        "max": 0.7797770376838354
+      },
+      "temperature": {
+        "min": 0.15964592939644456,
+        "median": 0.44881725856171084,
+        "max": 0.8303803876040194
+      },
+      "log_vegetation": {
+        "min": 0.07734778467809698,
+        "median": 0.5542733908425441,
+        "max": 0.834648312135094
+      },
+      "log_composite": {
+        "min": -0.07834057361804471,
+        "median": 0.4130442212898061,
+        "max": 0.7191898130917925
+      }
+    },
+    "cadence": {
+      "2": {
+        "power_pct": {
+          "min": 5.16803834682972,
+          "median": 5.886375387414585,
+          "max": 11.913416806051998
+        },
+        "endpoint": {
+          "min": 3.0,
+          "median": 7.5,
+          "max": 17.0
+        },
+        "ols_independent": {
+          "min": 4.0,
+          "median": 7.0,
+          "max": 12.0
+        },
+        "ols_conservative": {
+          "min": 5.0,
+          "median": 9.0,
+          "max": 15.0
+        },
+        "primary_stationary_direct_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 16.0
+        },
+        "primary_stationary_direct_ols": {
+          "min": 4.0,
+          "median": 8.0,
+          "max": 11.0
+        },
+        "primary_stationary_feasible_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 16.0
+        },
+        "primary_stationary_feasible_ols": {
+          "min": 4.0,
+          "median": 8.0,
+          "max": 12.0
+        },
+        "legacy_stationary_direct_endpoint": {
+          "min": 3.0,
+          "median": 9.5,
+          "max": 34.0
+        },
+        "legacy_stationary_direct_ols": {
+          "min": 4.0,
+          "median": 9.0,
+          "max": 32.0
+        },
+        "legacy_stationary_feasible_endpoint": {
+          "min": 3.0,
+          "median": 9.5,
+          "max": 34.0
+        },
+        "legacy_stationary_feasible_ols": {
+          "min": 4.0,
+          "median": 9.0,
+          "max": 32.0
+        },
+        "primary_detrended_direct_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 16.0
+        },
+        "primary_detrended_direct_ols": {
+          "min": 4.0,
+          "median": 7.5,
+          "max": 11.0
+        },
+        "primary_detrended_feasible_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 16.0
+        },
+        "primary_detrended_feasible_ols": {
+          "min": 4.0,
+          "median": 7.5,
+          "max": 11.0
+        },
+        "legacy_detrended_direct_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 22.0
+        },
+        "legacy_detrended_direct_ols": {
+          "min": 4.0,
+          "median": 8.0,
+          "max": 18.0
+        },
+        "legacy_detrended_feasible_endpoint": {
+          "min": 3.0,
+          "median": 8.0,
+          "max": 22.0
+        },
+        "legacy_detrended_feasible_ols": {
+          "min": 4.0,
+          "median": 8.0,
+          "max": 18.0
+        }
+      },
+      "3": {
+        "power_pct": {
+          "min": 5.379092225659458,
+          "median": 7.007148006879865,
+          "max": 20.89106175631943
+        },
+        "endpoint": {
+          "min": 2.0,
+          "median": 5.0,
+          "max": 11.0
+        },
+        "ols_independent": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "ols_conservative": {
+          "min": 4.0,
+          "median": 7.0,
+          "max": 12.0
+        },
+        "primary_stationary_direct_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 11.0
+        },
+        "primary_stationary_direct_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "primary_stationary_feasible_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 11.0
+        },
+        "primary_stationary_feasible_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "legacy_stationary_direct_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 23.0
+        },
+        "legacy_stationary_direct_ols": {
+          "min": 3.0,
+          "median": 7.0,
+          "max": 24.0
+        },
+        "legacy_stationary_feasible_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 23.0
+        },
+        "legacy_stationary_feasible_ols": {
+          "min": 3.0,
+          "median": 7.0,
+          "max": 24.0
+        },
+        "primary_detrended_direct_endpoint": {
+          "min": 2.0,
+          "median": 5.0,
+          "max": 11.0
+        },
+        "primary_detrended_direct_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "primary_detrended_feasible_endpoint": {
+          "min": 2.0,
+          "median": 5.0,
+          "max": 11.0
+        },
+        "primary_detrended_feasible_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 9.0
+        },
+        "legacy_detrended_direct_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 15.0
+        },
+        "legacy_detrended_direct_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 14.0
+        },
+        "legacy_detrended_feasible_endpoint": {
+          "min": 2.0,
+          "median": 6.0,
+          "max": 15.0
+        },
+        "legacy_detrended_feasible_ols": {
+          "min": 3.0,
+          "median": 6.0,
+          "max": 14.0
+        }
+      },
+      "5": {
+        "power_pct": {
+          "min": 6.057933461181537,
+          "median": 10.66985332634659,
+          "max": 48.04435176392621
+        },
+        "endpoint": {
+          "min": 2.0,
+          "median": 3.0,
+          "max": 7.0
+        },
+        "ols_independent": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "ols_conservative": {
+          "min": 3.0,
+          "median": 5.0,
+          "max": 8.0
+        },
+        "primary_stationary_direct_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "primary_stationary_direct_ols": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "primary_stationary_feasible_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "primary_stationary_feasible_ols": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 7.0
+        },
+        "legacy_stationary_direct_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 14.0
+        },
+        "legacy_stationary_direct_ols": {
+          "min": 3.0,
+          "median": 5.0,
+          "max": 16.0
+        },
+        "legacy_stationary_feasible_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 14.0
+        },
+        "legacy_stationary_feasible_ols": {
+          "min": 3.0,
+          "median": 5.0,
+          "max": 16.0
+        },
+        "primary_detrended_direct_endpoint": {
+          "min": 2.0,
+          "median": 3.0,
+          "max": 7.0
+        },
+        "primary_detrended_direct_ols": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 6.0
+        },
+        "primary_detrended_feasible_endpoint": {
+          "min": 2.0,
+          "median": 3.0,
+          "max": 7.0
+        },
+        "primary_detrended_feasible_ols": {
+          "min": 3.0,
+          "median": 4.0,
+          "max": 6.0
+        },
+        "legacy_detrended_direct_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 9.0
+        },
+        "legacy_detrended_direct_ols": {
+          "min": 3.0,
+          "median": 4.5,
+          "max": 10.0
+        },
+        "legacy_detrended_feasible_endpoint": {
+          "min": 2.0,
+          "median": 4.0,
+          "max": 9.0
+        },
+        "legacy_detrended_feasible_ols": {
+          "min": 3.0,
+          "median": 4.5,
+          "max": 10.0
+        }
+      }
+    }
+  },
+  "specifications": {
+    "V2_Primary_MatchedFullCov_NoEC": {
+      "mde95": {
+        "min": 5.128679055434445,
+        "median": 14.128324331973204,
+        "max": 32.34057249347673
+      },
+      "level": {
+        "min": 1.8502672135852616,
+        "median": 5.0970581336434435,
+        "max": 11.667468427343124
+      },
+      "above_five": 32
+    },
+    "V2_MatchedWF_Only_NoEC": {
+      "mde95": {
+        "min": 5.276615456359812,
+        "median": 15.217702651776586,
+        "max": 34.00626467873936
+      },
+      "level": {
+        "min": 1.9036380463804958,
+        "median": 5.4900718056896585,
+        "max": 12.268398141408763
+      },
+      "above_five": 32
+    },
+    "V2_ZeroCov_NoEC": {
+      "mde95": {
+        "min": 5.2558227381272005,
+        "median": 15.179450786942667,
+        "max": 33.84075950858794
+      },
+      "level": {
+        "min": 1.8961366830837711,
+        "median": 5.476271727619712,
+        "max": 12.208689045421258
+      },
+      "above_five": 32
+    },
+    "V2_Consistent_45_45_10_MatchedFullCov": {
+      "mde95": {
+        "min": 7.623524937812499,
+        "median": 23.889441858496124,
+        "max": 41.32019237738619
+      },
+      "level": {
+        "min": 2.7503296837101896,
+        "median": 8.618564457604268,
+        "max": 14.907034811215542
+      },
+      "above_five": 32
+    },
+    "V2_Power24yr_NoShape": {
+      "mde95": {
+        "min": 9.309744084133914,
+        "median": 15.668057607862647,
+        "max": 25.329167357230205
+      },
+      "level": {
+        "min": 3.358664884184916,
+        "median": 5.6525458074189565,
+        "max": 9.137972449033887
+      },
+      "above_five": 32
+    },
+    "V2_Legacy_EC8244_MatchedFullCov": {
+      "mde95": {
+        "min": 6.689198632139015,
+        "median": 20.695848563069546,
+        "max": 48.854276657895404
+      },
+      "level": {
+        "min": 2.413253935453712,
+        "median": 7.46641574558997,
+        "max": 17.625097099368112
+      },
+      "above_five": 32
+    },
+    "V2_Legacy_EC8244_ProxyCov_Shaped": {
+      "mde95": {
+        "min": 5.256584683693661,
+        "median": 15.005980580325947,
+        "max": 34.00974262044308
+      },
+      "level": {
+        "min": 1.8964115692454746,
+        "median": 5.413689095256183,
+        "max": 12.269652874145123
+      },
+      "above_five": 32
+    },
+    "V2_ShapeAdjusted_MatchedFullCov": {
+      "mde95": {
+        "min": 5.083773590516094,
+        "median": 13.793615417697218,
+        "max": 31.955273912430116
+      },
+      "level": {
+        "min": 1.834066724423986,
+        "median": 4.976305611700518,
+        "max": 11.528464733751486
+      },
+      "above_five": 32
+    },
+    "V2_AR1_Stationary_LevelAdj": {
+      "mde95": {
+        "min": 5.128679055434445,
+        "median": 14.128324331973204,
+        "max": 32.34057249347673
+      },
+      "level": {
+        "min": 1.9761615490473698,
+        "median": 5.650367488357254,
+        "max": 11.316107020198093
+      },
+      "above_five": 32
+    }
+  }
+}

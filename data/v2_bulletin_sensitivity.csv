@@ -1,0 +1,25 @@
+model,metric,rule,annual_above,annual_n,other_above,other_n,fisher_p
+primary,arithmetic,Original,0,5,3,7,0.20454545454545459
+primary,arithmetic,Exclude Qinghai,0,5,2,6,0.4545454545454546
+primary,arithmetic,Same year only,0,5,1,3,0.375
+primary,arithmetic,Lishui annual,1,6,2,6,1.0
+primary,log,Original,0,5,4,7,0.0808080808080808
+primary,log,Exclude Qinghai,0,5,3,6,0.1818181818181818
+primary,log,Same year only,0,5,2,3,0.10714285714285714
+primary,log,Lishui annual,1,6,3,6,0.5454545454545454
+power,arithmetic,Original,0,5,3,7,0.20454545454545459
+power,arithmetic,Exclude Qinghai,0,5,2,6,0.4545454545454546
+power,arithmetic,Same year only,0,5,1,3,0.375
+power,arithmetic,Lishui annual,1,6,2,6,1.0
+power,log,Original,0,5,3,7,0.20454545454545459
+power,log,Exclude Qinghai,0,5,2,6,0.4545454545454546
+power,log,Same year only,0,5,1,3,0.375
+power,log,Lishui annual,1,6,2,6,1.0
+legacy,arithmetic,Original,0,5,4,7,0.0808080808080808
+legacy,arithmetic,Exclude Qinghai,0,5,3,6,0.1818181818181818
+legacy,arithmetic,Same year only,0,5,2,3,0.10714285714285714
+legacy,arithmetic,Lishui annual,1,6,3,6,0.5454545454545454
+legacy,log,Original,0,5,5,7,0.027777777777777773
+legacy,log,Exclude Qinghai,0,5,4,6,0.0606060606060606
+legacy,log,Same year only,0,5,2,3,0.10714285714285714
+legacy,log,Lishui annual,1,6,4,6,0.24242424242424238
